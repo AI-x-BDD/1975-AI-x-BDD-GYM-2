@@ -13,8 +13,9 @@ description: 撰寫或修改任一 skill 的 SOP（流程）時使用。負責�
 
 ### Phase 2: 提案並取得共識
 
-2-1. [Write] 依 `rules/SOP 格式規範.md` 在對話中提出 SOP 草稿，並以 Mermaid flowchart 呈現流程
-2-2. [Think] 根據使用者回饋修訂草稿，直到使用者確認
+2-1. [Write] 依 `rules/SOP 格式規範.md` 在對話中提出 SOP 草稿
+2-2. [Write] 在對話中以 Mermaid flowchart 呈現草稿的流程
+2-3. [Think] 根據使用者回饋修訂草稿，直到使用者確認
 
 ### Phase 3: 寫入並檢查
 
