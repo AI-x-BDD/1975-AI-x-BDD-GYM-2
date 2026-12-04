@@ -52,7 +52,6 @@ HTTP/1.1 200 OK
 ### Description
 
 - 寫清楚適用的情況和要做到什麼，讓人能判斷某段內容有沒有遵守。
-- 一條 Rule 只講一個要求；有多個要求時，拆成多條 Rule。
 
 ### Good Example
 
@@ -65,6 +64,42 @@ API 查無指定資源時，回傳 HTTP 404。
 ```text
 API 遇到查無資源的情況時，要用適當的方式回應。
 ```
+
+## 一條 Rule 只講一個主題
+
+### Description
+
+- 同一個主題底下的小要求，合併成一條 Rule，在 Description 用條列或表格列出。
+- 不同主題才拆成不同的 Rule。
+
+### Good Example
+
+````markdown
+## 依動作選用標籤
+
+### Description
+
+| 標籤 | 使用時機 |
+|---|---|
+| `[Read]` | 讀取資料 |
+| `[Write]` | 建立或修改內容 |
+````
+
+### Bad Example
+
+````markdown
+## 讀取資料時使用 `[Read]`
+
+### Description
+
+讀取資料時使用 `[Read]`。
+
+## 建立或修改內容時使用 `[Write]`
+
+### Description
+
+建立或修改內容時使用 `[Write]`。
+````
 
 ## Good Example 與 Bad Example 各用一個 code block
 
