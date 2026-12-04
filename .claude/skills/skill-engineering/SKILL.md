@@ -1,6 +1,6 @@
 ---
 name: skill-engineering
-description: 要新建一支 skill，或要優化既有 skill 時使用。負責分析需求、找出問題根因，再編排 skill-form-sop、skill-derive-rule、skill-derive-template、skill-derive-script 完成修改。未驗證。
+description: 要新建一支 skill，或要優化既有 skill 時使用。負責分析需求、找出問題根因，再編排 skill-form-sop、skill-derive-rule、skill-derive-template、skill-derive-script 完成修改。
 ---
 
 ## SOP
